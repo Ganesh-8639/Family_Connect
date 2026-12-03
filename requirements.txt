@@ -1,0 +1,6 @@
+streamlit>=1.40
+pymysql>=1.1
+bcrypt>=4.0
+pillow>=10.0
+cryptography>=42.0
+requests>=2.31
